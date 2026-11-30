@@ -4,11 +4,12 @@
 
 User wants to watch the two revised diagnostic pages before making more website changes. Do not continue rewriting or request indexing again without a new instruction.
 
+- Brake Repair: approved plain-language rewrite, direct opening, findings categories, fee/approval details, safer transport wording and three matching FAQs applied November 30. Title: `Brake Repair in Missoula | Inspect First | Benchmark`. Removed historical review attribution/date for this new copy. No new indexing request submitted.
 - Homepage metadata approved November 30: `Auto Repair in Missoula | Clear Answers | Benchmark`; description: `Auto repair and diagnostics in Missoula. Benchmark explains the findings, repair options and costs so you can decide what work to approve.` Matching Open Graph metadata is scoped to the homepage. This approval is a specific exception to the pause on further service-page rewrites.
 - Electrical Diagnostics: approved copy and title `Electrical Diagnostics in Missoula | Find the Cause | Benchmark`, deployed and live-verified in commit `8d0304d`.
 - Car Noise Diagnosis: full revised copy with direct opening and title `Car Noise Diagnosis in Missoula | Find the Source | Benchmark`, deployed and live-verified in commit `0caeece`.
 - Both exact URLs received explicit Search Console **Indexing requested** confirmation on November 30, 2026. Priority crawl queue acceptance is not proof of crawling or indexing.
-- Next content review: `/services/ac-heating`. Follow with Brake Repair and Pre-purchase Inspection as performance-led candidates, then the older audit queue below. Queue only; further edits deferred while observing results.
+- Next content review: `/services/ac-heating`. Pre-purchase Inspection remains a later performance-led candidate, then the older audit queue below. Queue only; further edits deferred while observing results.
 - Initial follow-up: check exact-URL indexing/crawl status around December 7; assess query/page impressions, clicks, CTR and position after recrawl, with a fuller review around December 28. These are review suggestions, not scheduled reminders or automations.
 - Search Console Web (text), 28-day window November 1-28, 2026: 19 clicks, 954 impressions, 2% CTR, average position 15.4. This predates the November 30 revisions and cannot measure their effect.
 - Homepage: 18 clicks / 734 impressions / 2.5% CTR / position 10.1. Brake Repair: 0 / 104 / 0% / 15.1. Services: 0 / 101 / 0% / 4.4; disclosed queries include branded searches, so apparent high-position low CTR does not alone establish poor snippets.
