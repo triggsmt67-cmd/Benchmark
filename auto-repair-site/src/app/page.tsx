@@ -16,7 +16,16 @@ import { getHomepageSchema, serializeSchema } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Benchmark Automotive Service | Auto Repair in Missoula, MT",
+    absolute: "Auto Repair in Missoula | Clear Answers | Benchmark",
+  },
+  description: "Auto repair and diagnostics in Missoula. Benchmark explains the findings, repair options and costs so you can decide what work to approve.",
+  openGraph: {
+    title: "Auto Repair in Missoula | Clear Answers | Benchmark",
+    description: "Auto repair and diagnostics in Missoula. Benchmark explains the findings, repair options and costs so you can decide what work to approve.",
+    url: "https://www.benchmarkmissoula.com/",
+    siteName: "Benchmark Automotive Service",
+    locale: "en_US",
+    type: "website",
   },
   alternates: {
     canonical: "https://www.benchmarkmissoula.com/",

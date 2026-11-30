@@ -1,5 +1,20 @@
 # Benchmark Automotive website
 
+## November 30, 2026 checkpoint
+
+User wants to watch the two revised diagnostic pages before making more website changes. Do not continue rewriting or request indexing again without a new instruction.
+
+- Homepage metadata approved November 30: `Auto Repair in Missoula | Clear Answers | Benchmark`; description: `Auto repair and diagnostics in Missoula. Benchmark explains the findings, repair options and costs so you can decide what work to approve.` Matching Open Graph metadata is scoped to the homepage. This approval is a specific exception to the pause on further service-page rewrites.
+- Electrical Diagnostics: approved copy and title `Electrical Diagnostics in Missoula | Find the Cause | Benchmark`, deployed and live-verified in commit `8d0304d`.
+- Car Noise Diagnosis: full revised copy with direct opening and title `Car Noise Diagnosis in Missoula | Find the Source | Benchmark`, deployed and live-verified in commit `0caeece`.
+- Both exact URLs received explicit Search Console **Indexing requested** confirmation on November 30, 2026. Priority crawl queue acceptance is not proof of crawling or indexing.
+- Next content review: `/services/ac-heating`. Follow with Brake Repair and Pre-purchase Inspection as performance-led candidates, then the older audit queue below. Queue only; further edits deferred while observing results.
+- Initial follow-up: check exact-URL indexing/crawl status around December 7; assess query/page impressions, clicks, CTR and position after recrawl, with a fuller review around December 28. These are review suggestions, not scheduled reminders or automations.
+- Search Console Web (text), 28-day window November 1-28, 2026: 19 clicks, 954 impressions, 2% CTR, average position 15.4. This predates the November 30 revisions and cannot measure their effect.
+- Homepage: 18 clicks / 734 impressions / 2.5% CTR / position 10.1. Brake Repair: 0 / 104 / 0% / 15.1. Services: 0 / 101 / 0% / 4.4; disclosed queries include branded searches, so apparent high-position low CTR does not alone establish poor snippets.
+- Query `brake repair`: 0 clicks / 40 impressions / position 20.3. `pre purchase car inspection`: 0 / 34 / 17.6, all disclosed matching impressions on `/guides/how-to-choose-a-mechanic`, rather than the dedicated inspection service page. `mechanic missoula`: 0 / 27 / 10.6.
+- Ideas for later review: strengthen homepage service/benefit snippet, assess Brake Repair's relevance and evidence, inspect the dedicated Pre-purchase Inspection page's index/discovery status and guide-to-service links. Do not assume wording or missing indexing is the confirmed cause from these data alone. Query tables can omit anonymized queries; page impressions need not sum to site totals.
+
 ## October 23, 2026 handoff
 
 Repository: https://github.com/triggsmt67-cmd/Benchmark, branch `main`. App directory: `auto-repair-site`. Local checkout: `/Users/trevorriggs/Desktop/Benchmark/auto-repair-site`. Use this checkout, not the ChatGPT project mirror. Today's user authorized committing and pushing the accumulated changes at end of day. Git push and live deployment are separate verification steps; check production before requesting indexing.
