@@ -1,7 +1,8 @@
 ---
 title: "Car Making Noise"
+seoTitle: "Car Noise Diagnosis in Missoula | Find the Source | Benchmark"
 h1: "Car Noise Diagnosis in Missoula"
-description: "New grinding, clunking, squealing or rattling? Benchmark Automotive Service in Missoula checks vehicle noises before recommending repairs."
+description: "Grinding, clunking, squealing or rattling? Benchmark investigates car noises in Missoula and explains the findings before you decide on repairs."
 category: "Problem"
 featured: false
 order: 11
@@ -11,65 +12,79 @@ related:
   - steering-vibration
   - suspension-steering
 contactCta:
-  title: "Tell us about the noise"
-  description: "Send your vehicle details and let us know when you hear it. We'll contact you to discuss the next step and confirm appointment availability."
+  title: "Request a Noise Diagnostic Visit"
+  description: "Call (406) 317-1405 or send an appointment request. Include your vehicle’s year, make and model, when the noise began and the conditions when you hear it. We will contact you to discuss the next step and confirm appointment availability."
   label: "Request an Appointment"
 faqs:
-  - question: "Can I keep driving if my car is making a noise?"
-    answer: "A sound alone can't tell you whether the car is safe to drive. If braking or steering has changed, or the car feels unstable, stop driving as soon as you can safely pull over and arrange assistance. Otherwise, contact the shop to discuss the symptoms before deciding how to bring it in. Follow the instructions for any warning light or message in your owner's manual."
-  - question: "What if the noise goes away before my appointment?"
-    answer: "Tell us when you last heard it and what was happening at the time. A noise that comes and goes can take more investigation. Notes about a cold start, a turn or a bump can help us understand the conditions without asking you to recreate a potentially unsafe situation."
-  - question: "Is there a diagnostic fee, and is it credited toward repairs?"
-    answer: "Yes. Finding the source of a noise takes time, and the diagnostic fee covers that work. The fee is applied toward any repair we perform. Ask about the diagnostic charge when you arrange your visit so you know what to expect before authorizing service."
+  - question: "Is there a diagnostic fee?"
+    answer: "Yes. Investigating a noise takes time, and the diagnostic fee covers that work. Ask about the initial charge when arranging your appointment. If Benchmark performs the repair, the diagnostic fee is credited toward it. If more diagnostic work is needed, we explain the proposed testing and additional cost and get your approval before continuing."
+  - question: "What if I cannot describe the sound?"
+    answer: "Start with when it happens and what you are doing at the time. Tell us whether you notice it while starting, braking, turning, accelerating or going over a bump. Your own description is enough to begin the conversation."
+  - question: "What if another shop already replaced a part?"
+    answer: "Tell us what was replaced, what testing you know was performed and whether the noise changed afterward. Bring any available repair paperwork. That history helps us understand the concern and what has already been tried."
 ---
 
-## When do you hear the noise?
+Benchmark Automotive Service diagnoses vehicle noises in Missoula, including grinding, clunking, squealing and rattling. We investigate where the sound is coming from and explain the findings before you authorize repairs.
 
-A new grinding, clunking or rattling sound can be hard to describe. Start with when you hear it: while braking, turning, going over a bump or starting the car.
+Tell us when you hear it: while braking, turning, accelerating, going over bumps or starting the vehicle. You do not need to identify the failed part before requesting an appointment.
 
-Benchmark Automotive Service checks vehicle noises at our Missoula shop. You don't need to name the failed part. Tell us what changed and whether you've noticed any difference in braking, steering or how the car runs.
+If the noise disappears during your visit, we explain what we checked and what remains uncertain. If further investigation is needed, we explain the additional testing and cost and get your approval before continuing.
 
-## A noise doesn't tell you whether it's safe to drive
+## Tell us when you hear it
 
-There isn't a reliable rule that says a clunk can wait a week or a squeal is harmless. Similar sounds can come from different parts, and the sound alone doesn't show how much wear or damage is present.
-
-If braking or steering has changed, or the car feels unstable, stop driving as soon as you can safely pull over and arrange assistance. Follow the instructions for any warning light or message in your owner's manual.
-
-For other new noises, call the shop and describe the symptoms before deciding how to bring the vehicle in. Don't make a special trip to reproduce a noise if you have concerns about driving it.
-
-## What to tell us before an inspection
+“Clunk,” “rattle” and “squeal” are useful starting points. The conditions around the sound can help us choose the checks.
 
 Think about the last time you heard it:
 
 - Had you just started the car, or had you been driving for a while?
-- Were you braking, turning, accelerating or traveling at a steady speed?
+- Were you braking, turning, accelerating or going over a bump?
 - Did the sound change as the vehicle sped up or slowed down?
 - Did it seem to come from a wheel, under the hood or underneath the car?
 - Did it begin after a repair, a pothole impact or another change?
-- Have you noticed a warning light, vibration or change in handling?
+- Have you noticed a warning light, vibration or difference in handling?
 
-You might hear a rattle only on the first start of the day. Someone else may notice a hum that gets louder with speed. Those details help us plan the checks, even if neither description points to one specific part.
+Describe it in your own words. You do not need to decide whether the problem is a wheel bearing, a brake component or something else before calling.
 
-A note made after you've parked can help you remember what happened. There's no need to record a video or use your phone while driving.
+Make any notes once you are safely parked. Do not use your phone while driving or recreate an unsafe situation to capture the sound.
 
-## What we check
+## How we investigate the noise
 
-Vehicle noises can involve the brakes, steering, suspension, wheel bearings, engine accessories, exhaust or drivetrain. The inspection depends on the sound you report and the vehicle's condition.
+Vehicle noises can involve the brakes, steering, suspension, wheel bearings, engine accessories, exhaust or drivetrain. Similar sounds can come from different places.
 
-We look for the source before recommending a repair. A road test may help when the vehicle is safe to test, but it isn't the right starting point for every problem. Some concerns need an inspection first.
+We use your description and the vehicle’s condition to decide where to start. A road test may help when the vehicle is safe to test. Other concerns call for an inspection first.
 
-If the noise isn't present during the visit, we'll explain what we could check and what still needs investigation. A quiet visit doesn't automatically mean there's nothing wrong.
+As the investigation progresses, we explain what the checks show. If the findings support a repair recommendation, we explain the connection. If something remains uncertain, we explain what still needs checking.
 
-For more about a particular concern, see [brake repair](/services/brake-repair), [suspension and steering](/services/suspension-steering), [steering vibration](/services/steering-vibration) or [engine and performance diagnostics](/services/engine-and-performance).
+You can read more about related work on our [brake repair](/services/brake-repair), [suspension and steering](/services/suspension-steering), [steering vibration](/services/steering-vibration) and [engine diagnostics](/services/engine-and-performance) pages.
 
-## Ask about the diagnostic charge
+## Know what you are authorizing
 
-Finding a noise takes time. There is a diagnostic fee for that work, and it's applied toward any repair we perform.
+Finding the source of a noise takes diagnostic time. Ask about the initial charge when arranging your visit so you understand what you are authorizing.
 
-Ask about the charge when you contact us. We'll discuss the work before repairs move forward so you can decide what to authorize.
+If Benchmark performs the repair, the diagnostic fee is credited toward it.
 
-## Arrange a visit to our Missoula shop
+Some noises require more investigation than the initial diagnostic time allows. Before continuing with additional testing, we explain:
 
-Call (406) 317-1405 or [request an appointment](/contact). Include your vehicle's year, make and model, when the noise began and what you were doing when you heard it.
+- What we have found so far.
+- What further investigation we recommend.
+- What the additional work will cost.
 
-We're at 1914 North Ave W in Missoula. After-hours drop-off is available, and we'll confirm receipt the next business day. Ask for the current drop-off instructions when you arrange your visit, and wait for appointment confirmation before bringing the vehicle over.
+You approve that additional diagnostic work before we continue. You should understand whether you are authorizing more investigation or a repair.
+
+## If the noise does not happen here
+
+An intermittent noise may disappear during your appointment. We explain what we checked, what we could confirm and what we could not reproduce.
+
+We do not call the vehicle fixed simply because it was quiet during the visit.
+
+If further investigation is needed, we discuss useful observations you can make safely and arrange a return visit. Details such as a cold start, a particular turn or a change with vehicle speed may help us understand when the concern occurs.
+
+## Discuss driving concerns before bringing it in
+
+A sound alone cannot establish whether a vehicle is safe to drive.
+
+If braking or steering has changed, or the car feels unstable, stop driving as soon as you can safely pull over and arrange assistance. Follow the instructions for any warning light or message in your owner’s manual.
+
+For other new noises, contact the shop and describe the symptoms before deciding how to bring the vehicle in. Do not make a special trip to reproduce a noise if you have concerns about driving it.
+
+Our shop is at **1914 North Ave W, Missoula, MT 59801**. After-hours drop-off is available. Ask for the current instructions when arranging your visit. We confirm receipt the next business day. Wait for appointment confirmation before bringing the vehicle over.
