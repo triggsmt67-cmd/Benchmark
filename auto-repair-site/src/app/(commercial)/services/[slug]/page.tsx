@@ -58,18 +58,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         };
     }
 
-    const { title, description } = result.data;
+    const { title, description, seoTitle } = result.data;
     const displayTitle = title.toLowerCase().includes("missoula") ? title : `${title} in Missoula, MT`;
 
     return {
-        title: displayTitle,
+        title: seoTitle ? { absolute: seoTitle } : displayTitle,
         description: description || `Professional ${title.toLowerCase()} in Missoula. Accurate testing, honest recommendations, and confirmed repairs.`,
         alternates: {
             canonical: `https://www.benchmarkmissoula.com/services/${slug}`
         },
         openGraph: {
             url: `https://www.benchmarkmissoula.com/services/${slug}`,
-            title: displayTitle,
+            title: seoTitle || displayTitle,
             description: description || `Professional ${title.toLowerCase()} in Missoula. Accurate testing, honest recommendations, and confirmed repairs.`
         }
     };

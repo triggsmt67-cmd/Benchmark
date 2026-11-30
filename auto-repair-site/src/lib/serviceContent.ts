@@ -5,6 +5,7 @@ import matter from "gray-matter";
 export interface ServiceData {
     title: string;
     h1?: string;
+    seoTitle?: string;
     description: string;
     category: string;
     featured: boolean;

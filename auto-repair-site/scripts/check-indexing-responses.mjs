@@ -22,8 +22,10 @@ for (const path of ['/', '/services', '/services/electrical-diagnostics', '/serv
         assert.ok(!html.includes('testing \\u2014 not guesswork'));
     }
     if (path === '/services/electrical-diagnostics') {
-        assert.match(html, /When the problem happens matters/);
-        assert.match(html, /MC-11024858-0001/);
+        assert.match(html, /<title>Electrical Diagnostics in Missoula \| Find the Cause \| Benchmark<\/title>/);
+        assert.match(html, /Car Electrical Diagnostics in Missoula/);
+        assert.match(html, /Understand the diagnostic charge before work begins/);
+        assert.match(html, /You approve that additional diagnostic work before we continue/);
         assert.match(html, /Request an Appointment/);
         assert.ok(!html.includes('Reviewed by ASE Master Technicians'));
         assert.ok(!html.includes('Above 50mA'));
