@@ -35,7 +35,7 @@ You don’t need to know which part has failed. Start with what happens when you
 
 - Do you hear squeaking or grinding?
 - Does the pedal feel softer or lower than usual?
-- Does the steering wheel or brake pedal shake?
+- Does the [steering wheel or brake pedal shake](/services/steering-vibration)?
 - Does the vehicle pull to one side?
 - Is a brake warning light or message showing?
 
@@ -45,9 +45,9 @@ Tell us when it started, how often it happens and whether anyone has recently wo
 
 Brake noise or a change in pedal feel gives us a place to start. It doesn’t tell us which parts to replace.
 
-The checks depend on your concern and the vehicle. They may involve the pads, rotors, calipers, brake fluid or other parts of the brake system.
+The checks depend on your concern and the vehicle. They may involve the pads, rotors, calipers, [brake fluid](/services/fluid-services) or other parts of the brake system.
 
-A repair estimate should make sense to you. We’ll show you what we found and explain how it supports the recommended work. If we need more testing, we’ll say so.
+A repair estimate should make sense to you. We’ll show you what we found and explain how it supports the recommended work. If we need more testing, we’ll say so. Read more about [how we diagnose vehicle problems](/services/our-diagnostic-approach).
 
 ## What needs fixing now?
 
